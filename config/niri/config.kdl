@@ -143,13 +143,6 @@ layout {
         // length total-proportion=1.0
         place-within-column
         corner-radius 12
-        // active-color "#cba6f7" // catppuccin
-        // inactive-color "#1e1e2eAA" // catppuccin
-        // urgent-color "#f38ba8" // catppuccin
-
-        active-color "#76946A" // kanagawa
-        inactive-color "#1F1F28" // kanagawa
-        urgent-color "#FF5D62" // kanagawa
     }
 
     // You can customize the widths that "switch-preset-column-width" (Mod+R) toggles between.
@@ -204,7 +197,7 @@ layout {
         //
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "#1e1e2eAA"
+        // inactive-color "#1e1e2eAA"
 
         // You can also use gradients. They take precedence over solid colors.
         // Gradients are rendered the same as CSS linear-gradient(angle, from, to).
@@ -229,20 +222,16 @@ layout {
         on
 
         width 1.5
-        // active-color "#b4befeAA" // catppuccin
-        // active-color "#cba6f7" // catppuccin
-        active-color "#76946A" // kanagawa
+        // active-color "#cba6f7"
 
-        // inactive-color "#313244AA" // catppuccin
-        inactive-color "#2A2A37AA" // kanagawa
+        // inactive-color "#313244AA"
 
         // Color of the border around windows that request your attention.
-        // urgent-color "#f38ba8" // catppuccin
-        urgent-color "#FF5D62" // kanagawa
+        // urgent-color "#f38ba8"
 
         // Gradients can use a few different interpolation color spaces.
         // For example, this is a pastel rainbow gradient via in="oklch longer hue".
-        //
+
         // active-gradient from="#e5989b" to="#ffb4a2" angle=45 relative-to="workspace-view" in="oklch longer hue"
 
         // inactive-gradient from="#505050" to="#808080" angle=45 relative-to="workspace-view"
@@ -765,4 +754,4 @@ environment {
 
 spawn-at-startup "noctalia"
 
-// include "./noctalia.kdl"
+include "noctalia.kdl"
