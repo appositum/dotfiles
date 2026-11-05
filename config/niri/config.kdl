@@ -720,7 +720,7 @@ binds {
     // Mod+Shift+Space { switch-layout "prev"; }
 
     Mod+Shift+S { screenshot; }
-    Print { screenshot; }
+    Print { spawn-sh "$HOME/.scripts/screenshot/fullscreen_preview.sh"; }
     Mod+Print { spawn-sh "$HOME/.scripts/screenshot/crop_preview.sh"; }
     Alt+Print { screenshot-screen; }
     Ctrl+Print { screenshot-window; }
