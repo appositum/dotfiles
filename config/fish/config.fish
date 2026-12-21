@@ -247,25 +247,28 @@ function fish_prompt
   end
 end
 
-set -gx PATH "$HOME/.local/bin:$PATH"
-set -gx PATH "$HOME/.local/share/bin:$PATH"
-
-set -gx PATH "$HOME/.cargo/bin:$PATH"
-set -gx PATH "$HOME/.cabal/bin:$HOME/.ghcup/bin:$PATH"
+# git commit
+set -x VISUAL nvim
 
 set -x GPG_TTY (tty)
 
-# git commit
-set -x VISUAL vim
+set -gx PATH "$HOME/.local/bin:$PATH"
+set -gx PATH "$HOME/.local/share/bin:$PATH"
 
-
+# mason's language servers
 set -gx PATH "$HOME/.local/share/nvim/mason/bin:$PATH"
-set -gx PATH "$HOME/.pack/bin:$HOME/.idris2/bin:$PATH"
 
+### LANGUAGES & PACKAGES
+
+# rust
+set -gx PATH "$HOME/.cargo/bin:$PATH"
+
+# haskell
+set -gx PATH "$HOME/.cabal/bin:$HOME/.ghcup/bin:$PATH"
 set -q GHCUP_INSTALL_BASE_PREFIX[1]; or set GHCUP_INSTALL_BASE_PREFIX $HOME
 set -gx PATH $HOME/.cabal/bin $PATH $HOME/.ghcup/bin # ghcup-env
 
-# LEAN lang
+# lean
 set -gx PATH "$HOME/.elan/bin:$PATH"
 
 # swi-prolog
@@ -273,6 +276,8 @@ set -gx PATH "$HOME/.prolog/bin:$PATH"
 
 # asdf
 set -gx PATH "$HOME/.asdf/shims:$PATH"
+
+### .
 
 # tmux
 if status is-interactive
