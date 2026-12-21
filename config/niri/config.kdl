@@ -414,6 +414,20 @@ window-rule {
     min-height 580
 }
 
+window-rule {
+    match app-id="neovide"
+    default-column-width {
+        proportion 0.66667
+    }
+}
+
+window-rule {
+    match app-id="^.*.easyeffects$"
+    open-floating true
+    min-width 750
+    min-height 670
+}
+
 layer-rule {
     match namespace="^noctalia-backdrop"
     place-within-backdrop true
