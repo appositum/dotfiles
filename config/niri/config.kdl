@@ -454,9 +454,13 @@ binds {
     // Super+Alt+S allow-when-locked=true hotkey-overlay-title=null { spawn-sh "pkill orca || exec orca"; }
 
     Mod+Shift+C hotkey-overlay-title="Open control center" { spawn-sh "noctalia msg panel-open control-center"; }
-    Mod+Shift+P hotkey-overlay-title="Pick color from screen" { spawn-sh "niri msg pick-color | cut -d ' ' -f 2 | tail -1 | wl-copy -n"; }
+
+    Mod+M hotkey-overlay-title="Open system monitor" { spawn-sh "noctalia msg panel-open control-center system"; }
+
     Mod+N hotkey-overlay-title="Open notes scratchpad" { spawn-sh "noctalia msg panel-toggle noctalia/notes:panel"; }
     Mod+Ctrl+V hotkey-overlay-title="Open clipboard history" { spawn-sh "noctalia msg panel-open clipboard"; }
+
+    Mod+Shift+P hotkey-overlay-title="Pick color from screen" { spawn-sh "niri msg pick-color | cut -d ' ' -f 2 | tail -1 | wl-copy -n"; }
 
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
