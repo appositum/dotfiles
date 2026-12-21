@@ -97,7 +97,9 @@ function fish_greeting
   # set last (last -R -F -1 $USER | tail -1)
   # set login_time (echo $last | awk '{print $3,$4,$5,$6,$7}')
   # echo -e "Last login: $login_time\n          .                      \n       . '                       \n   . '                           \n  .                              \n .                               \n .         .' '.            __   \n  .        .   .           (__\_ \n   .         .         . -{{_(|8)\n     ' .  . ' ' .  . '     (__/  \n" | lolcat -p 0.7
-  echo -e "          .                      \n       . '                       \n   . '                           \n  .                              \n .                               \n .         .' '.            __   \n  .        .   .           (__\\ \n   .         .         . -{{_(|8)\n     ' .  . ' ' .  . '     (__/  \n" | lolcat -p 0.7
+  # echo -e "          .                      \n       . '                       \n   . '                           \n  .                              \n .                               \n .         .' '.            __   \n  .        .   .           (__\\ \n   .         .         . -{{_(|8)\n     ' .  . ' ' .  . '     (__/  \n" | lolcat -p 0.7
+
+  echo -e "   _\n   \`*-.\n    )  _`-.\n   .  : `. .\n   : _   '  \ \n   ; *` _.   `*-._\n   `-.-'          `-.\n     ;       `       `.\n     :.       .        \ \n     . \  .   :   .-'   .\n     '  `+.;  ;  '      :\n     :  '  |    ;       ;-.\n     ; '   : :`-:     _.`* ;\n   .*' /  .*' ; .*`- +'  `*'\n   `*-*   `*-*  `*-*'\n" | lolcat -p 0.7
 end
 
 function fish_title
